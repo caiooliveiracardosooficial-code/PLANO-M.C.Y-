@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plano M.C.Y — Dos 17 aos 22 anos</title>
+
+  <!-- Fontes otimizadas -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: #0e0e0e;
+      color: #f4f4f4;
+      margin: 0;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff9100, #ff4e00);
+      text-align: center;
+      padding: 80px 20px;
+      background-image: url('https://images.unsplash.com/photo-1531956656798-52c77c45f92a?auto=format&fit=crop&w=1200&q=80');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+    }
+
+    header h1, header p {
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 7vw, 4rem);
+      letter-spacing: 1.5px;
+      background: linear-gradient(90deg, #ff4e00, #ff9100, #ff4e00);
+      background-size: 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientShift 6s infinite linear, fadeDown 1s ease-out forwards;
+      margin-bottom: 10px;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header p {
+      font-size: clamp(0.9rem, 4vw, 1.2rem);
+      max-width: 800px;
+      margin: 0 auto;
+      animation: fadeUp 1s ease-out forwards;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 20px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      color: #ff9100;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(1.5rem, 5vw, 2.2rem);
+    }
+
+    ul li {
+      margin: 10px 0;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff9100, #ff4e00);
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 35px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(255, 100, 0, 0.4);
+    }
+
+    .cta-button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255, 100, 0, 0.6);
+    }
+
+    .countdown {
+      background: #1a1a1a;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      color: #ff9100;
+      font-size: 1.2em;
+      margin: 40px 0;
+    }
+
+    .testimonials {
+      background: #1b1b1b;
+      border-radius: 10px;
+      padding: 30px;
+    }
+
+    blockquote {
+      border-left: 4px solid #ff9100;
+      margin: 20px 0;
+      padding-left: 15px;
+      font-style: italic;
+    }
+
+    .price {
+      font-size: 1.6em;
+      color: #fff;
+      text-align: center;
+    }
+
+    .price del {
+      color: #888;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #111;
+      color: #aaa;
+      font-size: 0.9em;
+    }
+
+    .highlight {
+      color: #ff9100;
+      font-weight: bold;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        font-size: 0.95rem;
+      }
+      section {
+        margin: 40px 10px;
+      }
+      .cta-button {
+        padding: 12px 25px;
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🚀 PLANO M.C.Y — SUA VIRADA DOS 17 AOS 22</h1>
+    <p>Um guia prático e motivacional para jovens que querem parar de perder tempo com rifas e jogos de azar, e começar a construir um futuro real com foco, propósito e ação.</p>
+  </header>
+
+  <section id="intro">
+    <h2>🚨 Você sente que está desperdiçando tempo?</h2>
+    <p>Você acorda, mexe no celular, vê rifas, apostas, plataformas novas que prometem dinheiro rápido... e no fim sabe que isso não vai te levar a lugar nenhum.  
+    O <span class="highlight">Plano M.C.Y</span> foi feito pra quem quer sair desse ciclo e começar a agir de verdade.</p>
+  </section>
+
+  <section id="benefits">
+    <h2>⚡ O que é o Plano M.C.Y?</h2>
+    <ul>
+      <li>✅ Como parar de depender da sorte e assumir o controle da sua vida.</li>
+      <li>✅ Métodos para manter o foco e a disciplina mesmo sem motivação.</li>
+      <li>✅ Como definir um propósito real e transformar sonhos em planos.</li>
+      <li>✅ Hábitos que criam resultados reais em meses — não em anos.</li>
+    </ul>
+  </section>
+
+  <section id="content">
+    <h2>🧭 O que você vai encontrar:</h2>
+    <ul>
+      <li><strong>Capítulo 1:</strong> Mentalidade M.C.Y — entenda o que realmente é sucesso.</li>
+      <li><strong>Capítulo 2:</strong> Clareza e propósito — saiba para onde está indo.</li>
+      <li><strong>Capítulo 3:</strong> Foco e disciplina na prática.</li>
+      <li><strong>Capítulo 4:</strong> Dinheiro e direção — crie sua liberdade.</li>
+      <li><strong>Capítulo 5:</strong> Ação constante — o segredo dos que vencem cedo.</li>
+    </ul>
+  </section>
+
+  <section id="timer">
+    <div class="countdown">
+      ⏳ Oferta expira em: <span id="time"></span>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <div class="testimonials">
+      <h2>💬 Depoimentos</h2>
+      <blockquote>
+        “Antes eu gastava tudo em jogos de azar. Hoje, com o Plano M.C.Y, montei meu primeiro projeto e estou juntando dinheiro de verdade.”  
+        <br>— <strong>Lucas, 18 anos</strong>
+      </blockquote>
+      <blockquote>
+        “O M.C.Y abriu minha cabeça. Parei de reclamar e comecei a fazer. Minha rotina mudou completamente.”  
+        <br>— <strong>Rafaela, 17 anos</strong>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="price">
+    <h2>💰 Investimento simbólico — invista em você</h2>
+    <p class="price">
+      De <del>R$ 45,00</del> → por apenas <span class="highlight">R$ 34,99</span><br>
+      <small>(Acesso vitalício + Suporte direto)</small>
+    </p>
+    <p style="text-align:center; margin-top:30px;">
+      <a href="#" class="cta-button">👉 QUERO MEU PLANO AGORA</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Plano M.C.Y — Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    // Efeito de aparição ao rolar
+    const sections = document.querySelectorAll("section");
+    window.addEventListener("scroll", () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < triggerBottom) sec.classList.add("visible");
+      });
+    });
+
+    // Contagem regressiva 24h
+    const countdown = document.getElementById("time");
+    let deadline = new Date(Date.now() + 24 * 60 * 60 * 1000).getTime();
+
+    const timer = setInterval(() => {
+      let now = new Date().getTime();
+      let t = deadline - now;
+      if (t <= 0) {
+        clearInterval(timer);
+        countdown.innerHTML = "Oferta encerrada!";
+      } else {
+        let h = Math.floor((t / (1000 * 60 * 60)) % 24);
+        let m = Math.floor((t / (1000 * 60)) % 60);
+        let s = Math.floor((t / 1000) % 60);
+        countdown.innerHTML = `${h}h ${m}m ${s}s`;
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
